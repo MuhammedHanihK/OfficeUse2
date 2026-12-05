@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+uploads/
+npm-debug.log*
+*.exe
+*.msi
+*.zip
+*.crdownload
+/mongosh-2.14.3-win32-x64/
